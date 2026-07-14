@@ -1,0 +1,10 @@
+{
+  "name": "WeatherNow",
+  "description": "A modern, minimalist, and premium global weather application displaying real-time conditions and 7-day forecasts using the Open-Meteo API.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
